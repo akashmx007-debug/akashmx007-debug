@@ -1,84 +1,86 @@
-<!-- 🌟 PROFILE HEADER -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Hey+there!+👋+I'm+Akash+M;Software+Developer+%7C+Blockchain+Enthusiast;Full+Stack+Developer+%7C+Tech+Explorer" alt="Typing intro" />
+<p>
+<a href="https://portfolio-f3a23.web.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still.webp">
+    <img src="images/banner.webp" width="100%" alt="Akash M, AI Engineer and Full-Stack Developer. A glowing ball hops along the letters of the name, below a solar eclipse over hills made of dots.">
+  </picture>
+</a>
 </p>
 
-<p align="center">
-  <img src="https://i.postimg.cc/d1LvPP59/profile-banner.jpg" width="100%" />
-</p>
+I'm an AI engineer and full-stack developer in Bengaluru, India. I build document search that cites its pages and fraud models that explain their scores, along with the APIs and interfaces around them.
 
+**[Portfolio](https://portfolio-f3a23.web.app/)** · **[LinkedIn](https://www.linkedin.com/in/akashm302003)** · **[akashmx007@gmail.com](mailto:akashmx007@gmail.com)**
 
-# 🚀 About Me
+## AI projects
 
-I’m passionate about building scalable applications and exploring cutting-edge technologies like **Blockchain**, **AI**, and **Web Development**.  
-Currently, I’m working on **Blockchain Technology in Supply Chain Management**, aiming to enhance transparency, traceability, and security in logistics networks.
+<a href="https://page-wise-gamma.vercel.app"><img align="right" width="420" src="images/pagewise.webp" alt="PageWise: the document library, suggested questions, and the cited page with the matching lines marked in yellow"></a>
 
-- 🎓 Computer Science student passionate about software engineering and research.  
-- 💡 Interested in **Blockchain**, **Distributed Systems**, and **Web Technologies**.  
-- 🔭 Currently improving my skills in **Smart Contracts**, **DApps**, and **Cloud Computing**.  
-- 🌱 Learning **DevOps tools** and **Scalability optimization** techniques.  
-- 💬 Open to collaborating on open-source or blockchain-based research projects.  
-- 📫 Reach me at: **akashmx007@gmail.com**
+### PageWise
 
+**Ask your PDFs a question, and check the answer against the page it cites.**
 
-## 🧩 Tech Stack
+- Searches small chunks, then gives Gemini the full parent sections for context
+- Opens the cited page beside the answer, with the closest matching lines highlighted
+- Says "not found" instead of guessing when nothing in the documents is close enough
 
-**Languages:**  
-`Python` | `Java` | `C` | `C++` | `JavaScript` | `SQL`
+Python, FastAPI, LangChain, ChromaDB, Gemini, React, TypeScript
 
-**Web Development:**  
-`HTML` | `CSS` | `React.js` | `Node.js` | `Express.js` | `RESTful APIs`
+**[Live demo](https://page-wise-gamma.vercel.app)** · **[Code](https://github.com/akashmx007-debug/PageWise)**
 
-**Database & Cloud:**  
-`MySQL` | `MongoDB` | `Firebase` | `AWS`
+<br clear="both">
 
-**Blockchain & Research:**  
-`Ethereum` | `Solidity` | `Smart Contracts` | `Distributed Ledger` | `Consensus Algorithms`
+<a href="https://e-commerce-fraud-detection-ml.vercel.app"><img align="right" width="420" src="images/fraudguard.webp" alt="FraudGuard ML home page: a scanner picks a red parcel out on a conveyor belt, above the scores of two models"></a>
 
-**Tools & Platforms:**  
-`Git` | `GitHub` | `VS Code` | `Postman` | `Docker` | `Linux`
+### FraudGuard ML
 
+**Scores online orders for fraud, one at a time or by CSV, and shows what raised the risk.**
 
-## 💼 Featured Projects
+- ROC-AUC 0.830 and PR-AUC 0.398 on 23,634 orders, of which 5.2% are fraud
+- Four stacked models, with the threshold tuned on out-of-fold predictions
+- TreeSHAP ranks the factors behind each score
+- Backend cut from 730 MiB to 144 MiB
 
-### 🪙 Blockchain-Based Supply Chain Management
-> Enhancing transparency and traceability using **Ethereum Smart Contracts** and **IPFS**.  
-*Technologies:* Solidity, Web3.js, React, Node.js
+Python, scikit-learn, XGBoost, TreeSHAP, Flask, React, Tailwind CSS
 
-### 🔍 E-Commerce Fraud Detection using Machine Learning
-> Designed an ML-based model to detect and prevent fraudulent transactions in e-commerce platforms using classification algorithms.  
-*Technologies:* Python, Scikit-learn, Pandas, NumPy, Matplotlib
+**[Live demo](https://e-commerce-fraud-detection-ml.vercel.app)** · **[Code](https://github.com/akashmx007-debug/ecommerce-fraud-detection-ml)**
 
-### 🔐 Blockchain Scalability Research
-> Contributed to a research paper on **blockchain security and performance optimization** during my internship at **HKBK College of Engineering & Technology**.
+<br clear="both">
 
+## Also built
 
-## 🏆 Achievements
-- 🎯 **Blockchain Research Intern** — HKBK College of Engineering & Technology  
-- 🧾 Contributed to a **research paper on enhancing blockchain security and scalability**  
-- 🥇 Built multiple web apps showcasing **full-stack and blockchain integration**
+<a href="https://akashmx007-debug.github.io/securechain-using-blockchain/"><img align="right" width="420" src="images/securechain.webp" alt="Securechain: products spread over the nine steps from manufactured to delivered"></a>
 
+### Securechain
 
-## 🌐 Connect with Me
+**Supply chain management using blockchain, from manufacturer to customer.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/akashm302003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/akashmx007-debug"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:akashmx007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+- Nine steps, each signed by the account that made it and recorded on Ethereum
+- The contract refuses a step that is out of order or signed by the wrong account
+- The live version runs on the Sepolia test network, and anyone can read it without a wallet
 
+Solidity, OpenZeppelin, Hardhat, React, ethers, Material UI
 
-## 📊 GitHub Stats
+**[Live demo](https://akashmx007-debug.github.io/securechain-using-blockchain/)** · **[Code](https://github.com/akashmx007-debug/securechain-using-blockchain)**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akashmx007-debug&show_icons=true&theme=tokyonight" alt="Akash's GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akashmx007-debug&theme=tokyonight" alt="Akash's Streak Stats" height="165" />
-</p>
+<br clear="both">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashmx007-debug&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
-</p>
+## Skills
 
+| Area | Used in my projects and jobs, and *also worked with* |
+| :--- | :--- |
+| **Generative AI and RAG** | LangChain, Gemini, ChromaDB, embeddings, hierarchical chunking, semantic search<br>*Also: LangGraph, LangSmith, prompt engineering, AI agents, tool calling, guardrails* |
+| **Machine learning** | scikit-learn, XGBoost, ensemble stacking, TreeSHAP, pandas, feature engineering, out-of-fold validation, threshold tuning<br>*Also: NumPy, Matplotlib* |
+| **Backend and APIs** | Python, FastAPI, Flask, ASP.NET Core, C#, REST, Swagger<br>*Also: Node.js, Postman* |
+| **Frontend** | React, TypeScript, JavaScript, Tailwind CSS, HTML and CSS<br>*Also: Framer Motion* |
+| **Databases** | PostgreSQL, SQL<br>*Also: MySQL, MongoDB, Firebase* |
+| **Deployment and tools** | Git, GitHub, pytest, Vercel, Render<br>*Also: Docker, AWS, Linux, CI/CD, n8n, Zapier* |
+| **Blockchain** | Solidity, Ethereum, Hardhat, OpenZeppelin, ethers<br>*Also: Web3.js* |
 
-⭐ **"Code. Learn. Build. Repeat."**  
-Let’s connect and build something impactful together!
+## Background
+
+- **Software Trainee (Full-Stack Developer)** at InHawk IT Solutions, Bengaluru, since September 2026: ASP.NET Core Web APIs, React and TypeScript modules, and PostgreSQL.
+- **Blockchain Research Intern** at HKBK College of Engineering and Technology, February to May 2025. The work led to a published paper in IJSREM: [Enhancing Blockchain Security and Scalability](https://portfolio-f3a23.web.app/publications.pdf).
+- **Web Development Intern** at Zetpeak, October to November 2022.
+- **B.E. in Computer Science**, Visvesvaraya Technological University, 2021 to 2025.
+
+Talk to me about a role or a project: **[akashmx007@gmail.com](mailto:akashmx007@gmail.com)**
