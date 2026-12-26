@@ -2,7 +2,7 @@
 <a href="https://portfolio-f3a23.web.app/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still.webp">
-    <img src="images/banner.webp" width="100%" alt="Akash M, AI Engineer and Full-Stack Developer. A glowing ball hops along the letters of the name, below a solar eclipse over hills made of dots.">
+    <img src="images/banner.webp" width="100%" alt="Akash M, AI Engineer and Full-Stack Developer. An astronaut in front of a solar eclipse signals to a huge spaceship, while a glowing ball hops along the letters of the name over hills made of dots.">
   </picture>
 </a>
 </p>
